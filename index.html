@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM practice</title>
+    <style>
+        .highlight {
+            background: yellow;
+        }
+
+        .big {
+            font-size: 24px;
+        }
+
+        .active {
+            background-color: blue;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .show {
+            background-color: antiquewhite;
+            color: black;
+            padding: 5px;
+            border-radius: 10px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1 id="main-title">Welcome to JavaScript!</h1>
+    <p class="description">This is a paragraph.</p>
+    <input type="text" id="name-input" placeholder="Enter your name :">
+    <button id="greet-btn">Greet me</button>
+    <div id="greeting"></div>
+    <div id="output"></div>
+
+    <h2 id="sub-title">Bello!</h2>
+    <p class="content">I'm Taechin and I like</p>
+    <ul id="list">
+        <li>Thai Language</li>
+        <li>Maths</li>
+        <li>Science</li>
+    </ul>
+    <button id="style-btn">Change Style</button>
+    <div id="box" style="width:200px;height:100px;background:lightgray; margin-top: 5px;">
+        Click the button
+    </div>
+
+
+
+
+    <script>
+
+        let title = document.getElementById("main-title");
+        let paragraph = document.querySelector(".description");
+        let button = document.getElementById("greet-btn");
+        let stylebutton = document.querySelector("box")
+        let input = document.getElementById("name-input");
+        let greeting = document.getElementById("greeting");
+
+
+
+
+
+        //console.log("Title:", title);
+        //console.log("Paragraph:", paragraph)
+        //console.log("Button:", button);
+
+        title.textContent = "Hello Grade 9!";
+        paragraph.textContent = "Learning JavaScript is fun!";
+
+        // title.style.color = "blue";
+        // title.style.fontSize = "52px";
+        // title.style.background = "lightgray";
+        // title.style.padding = "20px";
+        // title.style.borderRadius = "10px";
+
+        title.classList.add("active");
+        //title.classList.remove("active");
+        //title.classList.toggle("active");
+
+       
+
+        box.classList.add("active")
+        //box.classList.remove("active")
+        //box.classList.toggle("active")
+        button.addEventListener("click", function () {
+            let name = input.value;
+            greeting.textContent = `Hello, ${name}!`;
+        });
+
+
+
+    </script>
+
+</body>
+
+</html>

@@ -22,10 +22,12 @@
         }
 
         .show {
-            background-color: antiquewhite;
-            color: black;
-            padding: 5px;
+            width: 200px;
+            height: 100px;
+            background: blue;
+            color: white;
             border-radius: 10px;
+            margin-top: 5px;
         }
     </style>
 
@@ -47,7 +49,7 @@
         <li>Maths</li>
         <li>Science</li>
     </ul>
-    <button id="style-btn">Change Style</button>
+    <button id="myBtn">Change Style</button>
     <div id="box" style="width:200px;height:100px;background:lightgray; margin-top: 5px;">
         Click the button
     </div>
@@ -60,7 +62,9 @@
         let title = document.getElementById("main-title");
         let paragraph = document.querySelector(".description");
         let button = document.getElementById("greet-btn");
-        let stylebutton = document.querySelector("box")
+        let stylebutton = document.getElementById('myBtn');
+        let box = document.getElementById("box")
+
         let input = document.getElementById("name-input");
         let greeting = document.getElementById("greeting");
 
@@ -85,17 +89,24 @@
         //title.classList.remove("active");
         //title.classList.toggle("active");
 
-       
 
-        box.classList.add("active")
+
+
         //box.classList.remove("active")
         //box.classList.toggle("active")
         button.addEventListener("click", function () {
-            let name = input.value;
+           let name = input.value;
             greeting.textContent = `Hello, ${name}!`;
         });
 
-
+        stylebutton.addEventListener("click", function () {
+            box.style.background = "blue"
+            box.style.color = "white"
+            box.style.borderRadius = "10px"
+            box.style.width = "100%"
+            box.style.height = "200px"
+            box.textContent = 'Noice!!';
+        });
 
     </script>
 
